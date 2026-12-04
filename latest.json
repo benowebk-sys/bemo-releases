@@ -1,10 +1,10 @@
 {
-  "version": "1.0.1",
-  "notes": "Test build for the in-app update check. No feature changes since 1.0.0.",
-  "pub_date": "2026-12-04T13:21:28Z",
+  "version": "1.0.2",
+  "notes": "Bemo Downloader 1.0.2: plugins in the Store can be checked for updates and updated; About has the Changelog and Project tabs back; Telegram upload errors show the real cause; FFmpeg H.264 conversion never overwrites another file and removes the source only after the new file is in place; gallery-dl is pinned with a SHA-256 check; audio tags show the cover thumbnail; background removal has a Remove button; external tools show what the app downloads and what you install yourself.",
+  "pub_date": "2026-12-04T14:11:32Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakVQYkE3bzA4YWJYeURNUzNGU0hQUENtRmE3ekorT0FPb3dLYWNlVjVaRWp6cnA2V3kvUWdBeWhNNnZscXVkaWxPYlhCc3hHOXhCZXVRd3FEZUlxTUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwNDY5CWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpyZEJMRDVQM1hZMlFJaDYyUnVzZ1RVNmtMSnBvampSMHlzaDVWRWwzM0hGb3Z0TTQxdWRwRGlhckxvaHFGY2k0R3J1dW13RmwxQlVhMVhIV1J0R2lBUT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakdyY0g0Y1YvMmEwMmloZ3NjOGt0Z3VqRjZhVEhsTkpicWJnbHAxQnJTdllaTmtXZkc2Z2ZVekpqNytpYW01RkdyallWemtDUFIxd2g3SVFPbCtHamdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkzNDc2CWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMgoyZ3o2KzhrVHlvTVU3N3lwWUpvOWxnYmh4czRySW13VjE1dUNIYkxBbjlYR2RBYnVzeklOc2kzbU0wT2RJVHRvWmZsNUhIdHBvT3UxUkVaS1F2WWRDdz09Cg==",
       "url": "https://raw.githubusercontent.com/benowebk-sys/bemo-releases/main/Bemo-Downloader-setup.exe"
     }
   }
