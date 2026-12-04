@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
   "notes": "Bemo Downloader 1.0.0",
-  "pub_date": "2026-12-04T09:27:38Z",
+  "pub_date": "2026-12-04T11:57:47Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakYxdVFzblpyNzNSdkZmSWYvSm9ORjRPMUx1RWhXc0I5RXl2NEtUVC9QOFBJSEdUc2xLZzRhNXNyTkNDa2FESEdpbmZnUHBmNGx2bS9XZHVBamcvcUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2NDQxCWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAp0dmhLdVI2OE1QODBqOFNTb3dCbXRCZFNkcm9ManpzWXNwRVIrZHV0ZjluQUNpMTZ0T1JHeC80d1hnWUpvSDdsVm9EMnZEcTUrczZnd0JlODJjVHhEZz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakZWVWtCUkJETGllTmhHVDViYTVpNHlyNU5KQXY5REZoQUgrMDJ3ZkZwVGxPL1Nqd1lXQkRCWDdNQXJUcVJlRCtsaFVCK0VUMDFHNlF2dUlVZ1k0dmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg1NDUwCWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAo2b3JRSHZkTnpEYmpFNnlzeWFPcXc0WDVrY1RjN2ZSNHVtOFZ4V3ErSEZKT002ZllhQkpPVmc3RnFsMWRCWWc4OU1abUl2WGxFV0dlbDV2T3lqc3FBZz09Cg==",
       "url": "https://raw.githubusercontent.com/benowebk-sys/bemo-releases/main/Bemo-Downloader-setup.exe"
     }
   }

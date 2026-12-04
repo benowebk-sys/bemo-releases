@@ -6,7 +6,7 @@ Bemo Downloader is a Windows app for downloading videos and audio from YouTube, 
 
 ## Download
 
-**[Download Bemo Downloader for Windows](https://github.com/benowebk-sys/bemo-releases/releases/latest/download/Bemo-Downloader-setup.exe)** (version 1.0.0)
+**[Download Bemo Downloader for Windows](https://raw.githubusercontent.com/benowebk-sys/bemo-releases/main/Bemo-Downloader-setup.exe)** (version 1.0.0)
 
 1. Run `Bemo-Downloader-setup.exe` and follow the steps.
 2. Later versions can be checked from inside the app: About, then Check for updates.
