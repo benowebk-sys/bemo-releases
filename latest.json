@@ -1,10 +1,10 @@
 {
-  "version": "1.0.9",
-  "notes": "Bemo Downloader 1.0.9: Bemo AI follows Facebook share links to the real profile, so the profile name and its posts are found, and share links no longer fall back to a Facebook login page.",
-  "pub_date": "2026-12-05T13:13:29Z",
+  "version": "1.0.10",
+  "notes": "Bemo Downloader 1.0.10: the Facebook Videos list in Bemo AI no longer stays on \"Loading posts\"; the list reads the full result, shows a clear message when the page cannot be read, and stops a read that takes longer than 10 minutes.",
+  "pub_date": "2026-12-05T16:10:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakF4VFg0eG1uOFdTd0RuOFh5cDlYVUR3OGJLVmdFczYwUjByV2pGUzRtQjl4RkE4YW8rdExmWFVBcytrN3UrdnJQdWVYenNOb3M5VnpXLys5bmsremdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc2Mzk2CWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOQplZjNVZG13MTZBT3MzL1JGdFp5MjFEMXFXZFBPOTU4Z3RDMzg2SGdJMVExd3B3b2drU2YyUE0zRHpjNVd4QWpoTFNHb09oSjhsbFdPWmFQWFJsUVZEdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2Zjak9pNk1SU1JUN3JLOXh2MWZ1ZFFkVUhPOS91RVRDeGgxcTJaTTNjeVRoOTR0M0lIYUQ5WDllelI1N0RCekh4M0krNXlyT3ZOTjdvMzhnL0dsV05Uc0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg3MDEwCWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEwCmZES2xGQ2FIcmYyektMWVptVlhreHdVR1pMaGdPMEJ1QXk3YU56NGlxS3ROVitFRXpCYnBjOGgrdHorYVFvd3pDTU03RzZsd0x3YU95TzNuUkxLRERnPT0K",
       "url": "https://raw.githubusercontent.com/benowebk-sys/bemo-releases/main/Bemo-Downloader-setup.exe"
     }
   }
