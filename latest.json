@@ -1,10 +1,10 @@
 {
-  "version": "1.0.7",
-  "notes": "Bemo Downloader 1.0.7: Bemo AI Choose items grid (pick posts from a profile and download only those, with Photos and Videos tabs), and Tesseract OCR, LibreOffice, Everything es, fd and KDE Connect can be installed from the app with an Install button. Each download is checked with SHA-256 before it is installed.",
-  "pub_date": "2026-12-04T17:19:36Z",
+  "version": "1.0.8",
+  "notes": "Bemo Downloader 1.0.8: Bemo AI reads Facebook share links and full Facebook profile lists, Instagram and TikTok profiles now list their posts in Choose items, and a banner shows when an update is ready with a What's new box after the update.",
+  "pub_date": "2026-12-05T02:37:13Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakliMU9NaytZbjZpWFovYWlBT21iMnhCRFpFWVA0RGZoTWl4OGlSTGIyaCtKTFJDU0Q2WUNpbDNjTml6R2U4T2U0UkRxQ0k5K0o5ZkdsTTBZSFMxS0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA0NzYwCWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNwprMHNqUEdxMXRIcDFaVkZScWhYUE1Fc0lEM3hSS1dQSUFkMUdlYkFZNEovSWRjeU1sN0RWVGpRYmE5ZksyUGFUZVMwR3dGbkRUSmc3U0hBK3I5N29Cdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2Zjak9BK3BPZ1I5WE43R1lYVGVFM1pBVE9MNG90SElGM2duVVFVMFAraFppcDhNMHg1TjVnZ2w4SWFWMndPaDlIWUhxVE41Ly9MUFlRN1lHcmhZenh5NXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM4MjE3CWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOApmaml4SFY0Tm1EaTZQRVJEL21JaGxzQ3NsdTU0QlZrVDZBNG40d3ptdGhlZURtcHVFR0hsWjBqdldMU3FmMkZhRlNGcmNMYjhmUnkwRUhDMjhXeWFCdz09Cg==",
       "url": "https://raw.githubusercontent.com/benowebk-sys/bemo-releases/main/Bemo-Downloader-setup.exe"
     }
   }
