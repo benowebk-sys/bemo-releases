@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "notes": "Bemo Downloader 1.0.4: fixes the Instagram profile video download error, and removes a leftover sample card from the typography settings.",
-  "pub_date": "2026-12-04T15:31:26Z",
+  "version": "1.0.7",
+  "notes": "Bemo Downloader 1.0.7: Bemo AI Choose items grid (pick posts from a profile and download only those, with Photos and Videos tabs), and Tesseract OCR, LibreOffice, Everything es, fd and KDE Connect can be installed from the app with an Install button. Each download is checked with SHA-256 before it is installed.",
+  "pub_date": "2026-12-04T17:19:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakFRbEhOZWFicTNVaTY4SVdnUDJDd0ZhQnFoZHhZUDFNbHVESUhKU2oycHJIeVptVGhFdHRucS9YMXlTYnFRZndmbzNISUdnemJSNVFBOHFqZGYrWVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4MjY5CWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNAp1NCtkbzFlT3JiRGhBWndNTVl2UGFDYzlQQmhpY2Y5R2oydVZ3OWd1cnF2THFJRlpJTzIycEVpS0ZlQVFmV0x6UWY3MHJwbnN3d3l6bVJsVjNUV2FCQT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQndTbk5PT2ZjakliMU9NaytZbjZpWFovYWlBT21iMnhCRFpFWVA0RGZoTWl4OGlSTGIyaCtKTFJDU0Q2WUNpbDNjTml6R2U4T2U0UkRxQ0k5K0o5ZkdsTTBZSFMxS0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA0NzYwCWZpbGU6QmVtbyBEb3dubG9hZGVyXzEuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNwprMHNqUEdxMXRIcDFaVkZScWhYUE1Fc0lEM3hSS1dQSUFkMUdlYkFZNEovSWRjeU1sN0RWVGpRYmE5ZksyUGFUZVMwR3dGbkRUSmc3U0hBK3I5N29Cdz09Cg==",
       "url": "https://raw.githubusercontent.com/benowebk-sys/bemo-releases/main/Bemo-Downloader-setup.exe"
     }
   }
